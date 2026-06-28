@@ -1,0 +1,22 @@
+{
+  "name": "MeldDev.AddressablesCore.Demo.Zenject",
+  "rootNamespace": "MeldDev.AddressablesCore.Demo.ZenjectIntegration",
+  "references": [
+    "MeldDev.AddressablesCore.AddressablesManagement",
+    "MeldDev.AddressablesCore.ConfigLoading",
+    "MeldDev.AddressablesCore.Demo.Shared",
+    "MeldDev.AddressablesCore.Zenject",
+    "Zenject"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "ZENJECT"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

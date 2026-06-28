@@ -1,0 +1,18 @@
+{
+  "name": "MeldDev.AddressablesCore.Demo.Plain",
+  "rootNamespace": "MeldDev.AddressablesCore.Demo.PlainIntegration",
+  "references": [
+    "MeldDev.AddressablesCore.AddressablesManagement",
+    "MeldDev.AddressablesCore.ConfigLoading",
+    "MeldDev.AddressablesCore.Demo.Shared"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

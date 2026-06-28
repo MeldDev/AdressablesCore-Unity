@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Default Local Group
+  m_GUID: 86849cfe34156da4ab45a6a5f5349144
+  m_SerializeEntries:
+  - m_GUID: 01337a33770f82047a6e437e0514b53a
+    m_Address: Assets/AddressablesCore/Demo/DemoConfigs/DemoEconomyConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a8d18cc31d4bb984d91629ee29337145
+    m_Address: Assets/AddressablesCore/Demo/DemoConfigs/DemoBalanceConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d77de3c615ff59a40924f30093063f0e
+    m_Address: Assets/AddressablesCore/Demo/DemoConfigs/AddressableConfigsCatalog.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 752bf4cfefe9ef9488184a809c3e5eb1, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: a2b4fa641171e0d47a86f3c5f2ab27c5, type: 2}
+    - {fileID: 11400000, guid: c8b59de59eabd614ab44de1307d15547, type: 2}

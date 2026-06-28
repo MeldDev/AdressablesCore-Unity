@@ -1,0 +1,19 @@
+{
+  "name": "MeldDev.AddressablesCore.Demo.Shared",
+  "rootNamespace": "MeldDev.AddressablesCore.Demo",
+  "references": [
+    "MeldDev.AddressablesCore.ConfigLoading",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "MeldDev.AddressablesCore.AddressablesManagement"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

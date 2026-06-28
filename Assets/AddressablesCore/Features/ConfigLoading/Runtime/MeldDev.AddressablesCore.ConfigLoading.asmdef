@@ -1,0 +1,17 @@
+{
+  "name": "MeldDev.AddressablesCore.ConfigLoading",
+  "rootNamespace": "MeldDev.AddressablesCore",
+  "references": [
+    "MeldDev.AddressablesCore.AddressablesManagement",
+    "Unity.Addressables"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
